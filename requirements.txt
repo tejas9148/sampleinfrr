@@ -1,0 +1,33 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic-settings==2.7.0
+
+# PDF processing
+pymupdf==1.25.2
+pdfplumber==0.11.4
+pypdf==5.1.0
+
+# Vector store
+chromadb==0.6.3
+
+# Embeddings
+sentence-transformers==3.3.1
+
+# LLM (Gemini)
+google-generativeai==0.8.4
+
+# SQLite ORM / migrations (Phase 1+)
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.28.1
+tenacity==9.0.0
+
+# Dev / test
+pytest==8.3.4
+pytest-asyncio==0.25.0
+ruff==0.8.4
